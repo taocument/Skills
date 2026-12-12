@@ -1,12 +1,12 @@
 ---
 name: xaivis
 description: >-
-  XAIVIS (Cross-AI, Extensible, Multi-Scenario Visual Prompt Kit).
+  XAIVIS (Cross-AI Visual Info System).
   Use when designing teaching slides, infographics, sketchnotes, or multi-page visual series
   with Traditional Chinese zero-typo guardrails, classroom-friendly contrast, and layout-lock consistency.
 ---
 
-# XAIVIS — 跨平台可擴充視覺繪圖提示詞工具組
+# XAIVIS — Cross-AI Visual Info System（跨平台視覺資訊系統）
 
 > **設計定位**：跨 AI 平台通用（Antigravity / ChatGPT / Gemini / Claude）、可模組化擴充、專注「視覺美感」與「繁體中文零錯字」。
 > **跨平台互動原則**：所有可自訂選項一律以**「編號清單（標註預設推薦）＋ 開放自訂」**呈現；若當前平台支援互動式點選元件，可轉為點選選單，否則以純文字編號對話回覆即可。
@@ -131,3 +131,4 @@ description: >-
 | `v1.1.0` | `261212 09:07` | 新增版本更新紀錄規範，並連動 GitHub `taocument/Skills` 公開倉庫同步備份流程 |
 | `v1.2.0` | `261212 09:53` | 互換 A/B 鎖定模式並將無字底圖＋原生疊字設為預設；新增兩級投影字級標準、字體選項與 AI 建議、跨平台互動原則及生圖後自我 QC 規範 |
 | `v1.3.0` | `261212 10:22` | 新增輸出格式與解析度規格（1080p 預設、4K 運鏡、7-11 ibon 4×6 明信片 300 DPI JPG/RGB/安全邊界、A4/A3 印刷級）及底圖畫質防呆規範 |
+| `v1.3.1` | `261212 10:27` | 正式定義縮寫全名為 Cross-AI Visual Info System（跨平台視覺資訊系統） |
