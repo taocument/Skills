@@ -116,10 +116,12 @@ description: >-
 1. **保持模組獨立**：新風格直接新增於「風格模板庫」區塊，不更動核心防錯字與連續頁鎖定規則。
 2. **外掛參考檔**：若日後累積大量專用版型骨架或色票，可建立同級 `references/` 資料夾存放子檔案，保持主檔精簡。
 3. **維持跨平台純淨**：禁止寫入單一軟體專用的私有語法，確保整份 Markdown 仍可直接複製至任何 AI 平台使用。
-4. **強制版本與雙端同步備份**：每次異動或擴充 `XAIVIS` 時，必須同步完成以下三件事：
+4. **強制版本與雙端同步備份**：每次異動或擴充 `XAIVIS` 時，必須同步完成以下四件事：
    * 遞增語意化版號（如 `v1.1.0` → `v1.2.0` / `v1.1.1`），並於檔尾更新紀錄表載明 `YYMMDD HH:mm` 時間與異動摘要。
    * 同步更新兩處全域檔案：`C:\Users\iKodec\.gemini\config\skills\xaivis\SKILL.md` 與 `C:\Users\iKodec\.agents\skills\xaivis\SKILL.md`。
    * 將整個全域 `C:\Users\iKodec\.gemini\config\skills\` 目錄備份至 GitHub `taocument/Skills`（Public 倉庫，本機路徑 `C:\Users\iKodec\Documents\Skills`），並以「`版次 + YYMMDD HH:mm + 摘要`」作為 commit message 執行 `git push`。
+   * 為該版次加上 Git Tag（`git tag vX.Y.Z`）並執行 `git push --tags`，保留可視化版號快照。
+5. **版本還原規範**：當使用者要求「復原／退回前一版或指定 `vX.Y.Z`」時，於 `C:\Users\iKodec\Documents\Skills` 優先以不破壞歷史的 `git revert HEAD --no-edit` 或 `git checkout vX.Y.Z -- xaivis/SKILL.md` 還原並 `git commit` + `git push`，再同步覆蓋回上述兩處本機全域 `SKILL.md`。
 
 ---
 
@@ -132,3 +134,4 @@ description: >-
 | `v1.2.0` | `261212 09:53` | 互換 A/B 鎖定模式並將無字底圖＋原生疊字設為預設；新增兩級投影字級標準、字體選項與 AI 建議、跨平台互動原則及生圖後自我 QC 規範 |
 | `v1.3.0` | `261212 10:22` | 新增輸出格式與解析度規格（1080p 預設、4K 運鏡、7-11 ibon 4×6 明信片 300 DPI JPG/RGB/安全邊界、A4/A3 印刷級）及底圖畫質防呆規範 |
 | `v1.3.1` | `261212 10:27` | 正式定義縮寫全名為 Cross-AI Visual Info System（跨平台視覺資訊系統） |
+| `v1.3.2` | `261212 19:51` | 於自我擴充規範新增 Git Tag 版號快照與版本還原雙端同步機制 |
